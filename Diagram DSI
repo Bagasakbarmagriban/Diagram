@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor User
+    participant System
+
+    User ->> System: Saya ingin menyewa e-skuter
+    System ->> User: Tolong berikan nomor telepon atau alamat email
+    User ->> System: Nomor telepon: 08123456789
+    System ->> User: Anda Raka Adi, Jl. Sudirman No. 20. Benar?
+    User ->> System: Ya
+    System ->> User: Dari lokasi mana ingin mengambil skuter?
+    User ->> System: TMII anjungan Provinsi Bengkulu
+    System ->> User: Ada Skuter A (80%) & Skuter B (95%). Mana yang ingin Anda sewa?
+    User ->> System: Skuter B
+    System ->> User: Biaya Rp5.000 buka kunci + Rp2.000/10 menit. Apakah ingin melanjutkan?
+    User ->> System: Ya
+    System ->> User: Tagih Rp5.000 dari GoPay ****5543. Setuju?
+    User ->> System: Ya
+    System ->> User: Pembayaran berhasil. Skuter terbuka. Tarif Rp2.000/10 menit
+    User ->> System: Oke, terima kasih
